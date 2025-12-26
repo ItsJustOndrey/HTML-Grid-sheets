@@ -1,0 +1,78 @@
+    head {
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #ffffff50;
+        margin: 10px;
+    }
+
+    #intro_p {
+        font-size: 1.2em;
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        color: #555555;
+    }
+
+    #search_section {
+        text-align: center;
+        margin-bottom: 20px;
+        input[type="text"] {
+            border-radius: 8px;
+            border: 2px solid #cccccc;
+            padding: 8px;
+            width: 250px;
+        }
+        button {
+            border: 2px solid #cccccc;
+            background-color: #f2f2f2;
+            cursor: pointer;
+        }
+    }
+
+    #title_header {
+        color: #333333;
+        font-family: fantasy;
+        text-align: center;
+        text-shadow: 2px 2px #cccccc;
+        font-weight: lighter;
+        margin:0 auto;
+    }
+
+    #show_list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: left;
+    }
+    .show_header {
+        font-size: 1.1em;
+        margin: 0;
+        color: #222222;
+    }
+    .show_card {
+        border: 1px solid #dddddd;
+        border-radius: 8px;
+        padding: 15px;
+        margin: 10px;
+        width: 220px;
+        box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        font-family: 'Verdana', sans-serif;
+    }
+    .hoverable:hover {
+        transform: scale(1.05);
+        box-shadow: 4px 8px 16px rgba(0, 0, 0, 0.2);
+
+        /* Pain point to mention. Difficulty making smooth transition when scaling */
+        p {
+            transform: scale(0.9524);
+        }
+        
+    }
+
+    .show_img {
+        width: 200px;
+        height: auto;
+        border-radius: 4px;
+        margin-bottom: 10px;
+    }

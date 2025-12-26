@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title id="main_title">Favorite TV Shows</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+        
+    </head>
+    <body>
+        <h1 id="title_header">My Favorite TV Shows</h1>
+        <p id="intro_p">
+            Welcome to my webage showcasing some of my favorite TV shows!
+            On this page, I will share a few of the shows that I enjoy watching the most. 
+            There are many genres and styles of TV shows that I have found entertaining over the years.
+            The few listed will be a small collection of my top favorites.
+        </p>
+
+        <!-- Search Functionality -->
+        <div id="search_section">
+            <input id="search_input" type="text" placeholder="Search for a TV show...">
+            <button id="search_button">Search</button>
+        </div>
+
+        <div id="show_list">
+            <!-- used to blueprint show cards 
+
+            <div id="s1" class="show_card hoverable">
+                <img src="fallout.jpg" alt="Fallout poster" class="show_img">
+            </div>
+            <div id="s2" class="show_card hoverable">
+                <img src="haunting of hill house.jpg" alt="Haunting of Hill House poster" class="show_img">
+            </div>
+            <div id="s3" class="show_card hoverable">
+                <img src="the office.jpg" alt="The Office poster" class="show_img">
+
+            </div>
+            <div id="s4" class="show_card hoverable">
+                <img src="bocchi the rock.jpg" alt="Bocchi the Rock poster" class="show_img">
+
+            </div>
+            <div id="s5" class="show_card hoverable">
+                <img src="frieren beyond journeys end.jpg" alt="Frieren: Beyond Journey's End poster" class="show_img">
+
+            </div>
+            -->
+ 
+        </div>
+    
+        <script src="{{ url_for('static', filename='js/script.js') }}" async defer></script>
+        
+    </body>
+</html>
